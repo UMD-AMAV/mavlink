@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<mavlink>
+  <include>development.xml</include>
+  <enums>
+    <enum name="LEV_CMD">
+      <entry value="50001" name="LEV_CMD_SPIN_UP">
+        <description>Leviathan transitions to spinning mode</description>
+      </entry>
+      <entry value="50002" name="LEV_CMD_SPIN_DOWN">
+        <description>Leviathan transitions to non-spinning mode</description>
+      </entry>
+    </enum>
+  </enums>
+</mavlink>
+
